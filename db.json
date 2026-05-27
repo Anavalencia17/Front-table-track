@@ -1,0 +1,18 @@
+{
+  "reservas": [
+    {
+      "id": "1",
+      "nombreCliente": "Carlos Pérez",
+      "fechaHora": "2026-05-27T20:00",
+      "cantidadPersonas": 4,
+      "estado": "Confirmada"
+    },
+    {
+      "id": "2",
+      "nombreCliente": "Laura Gómez",
+      "fechaHora": "2026-05-27T21:30",
+      "cantidadPersonas": 2,
+      "estado": "En Espera"
+    }
+  ]
+}
